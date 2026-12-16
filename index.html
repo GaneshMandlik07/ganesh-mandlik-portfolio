@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganesh Mandlik | Frontend / Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">GM<span>.</span></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <ul class="nav-list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#strengths">Strengths</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+      <li><a href="assets/Resume.pdf" class="nav-resume resume-link" download="Ganesh-Mandlik-Resume.pdf">Resume</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="panel-light"></div>
+  <div class="panel-img"></div>
+
+  <div class="hero-content">
+    <div class="hero-text">
+      <span class="hero-badge">Welcome to my portfolio</span>
+      <h1>Hi, I'm <span class="grad">Ganesh Mandlik</span></h1>
+      <p class="typed-line">I'm into <span id="typed"></span><span class="cursor">|</span></p>
+      <p class="hero-description">Computer Science graduate from Pune. I build web apps and dashboards, including a voice therapy management system, a Power BI analytics dashboard and a browser-based daily tracker.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See my projects</a>
+        <a href="assets/Resume.pdf" class="btn btn-ghost resume-link" download="Ganesh-Mandlik-Resume.pdf">Download CV</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="code-card">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <pre><span class="k">const</span> ganesh = {
+  <span class="p">role</span>: <span class="s">"Frontend / Full-Stack"</span>,
+  <span class="p">degree</span>: <span class="s">"B.Sc. Computer Science"</span>,
+  <span class="p">cgpa</span>: <span class="n">8.91</span>,
+  <span class="p">city</span>: <span class="s">"Pune"</span>,
+  <span class="p">learning</span>: <span class="s">true</span>,
+  <span class="p">openToWork</span>: <span class="s">true</span>
+};</pre>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- 0. WHAT I DO -->
+  <section class="section services-section reveal" id="services">
+    <div class="container">
+      <h2 class="section-title">What I Do</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Web Development</h3>
+          <p>Building responsive, accessible websites and web apps with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="service-card">
+          <h3>Data Analytics</h3>
+          <p>Turning raw data into clear insights and dashboards using Power BI and SQL.</p>
+        </div>
+        <div class="service-card">
+          <h3>Python Programming</h3>
+          <p>Writing clean scripts and small applications for automation, data handling, and more.</p>
+        </div>
+        <div class="service-card">
+          <h3>Design & Content</h3>
+          <p>Creating visuals, basic video edits, and content using Canva and creative tools.</p>
+        </div>
+        <div class="service-card">
+          <h3>Electronics & IoT</h3>
+          <p>Hands-on Arduino and embedded C projects, from idea to working prototype.</p>
+        </div>
+        <div class="service-card">
+          <h3>Problem Solving</h3>
+          <p>Breaking down real-world problems and building practical, efficient solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. ABOUT -->
+  <section class="section about-section reveal" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>I am a <strong>Computer Science graduate</strong> (CGPA 8.91) working in web development and data analytics. My web projects use HTML, CSS, JavaScript, Python and SQLite, and I build dashboards in Power BI.</p>
+        <p>My VoiceCare System keeps patient records, therapy sessions and progress notes for voice therapy in one place. I also built an Arduino-based Food Nutrient Indicator, which won 3rd Rank at Avishkar.</p>
+        <p>Right now I'm deepening my JavaScript and full-stack skills and learning more advanced data analytics techniques.</p>
+      </div>
+      <div class="stats">
+        <div><b>8.91</b><span>CGPA</span></div>
+        <div><b>5+</b><span>Projects Built</span></div>
+        <div><b>4+</b><span>Certifications</span></div>
+        <div><b>3rd</b><span>Rank at Avishkar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. EDUCATION -->
+  <section class="section education-section reveal" id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <article class="education-card">
+          <h3>Bachelor of Science in Computer Science</h3>
+          <p class="institution">Savitribai Phule Pune University</p>
+          <p>Marathwada Mitra Mandal's College of Commerce, Pune</p>
+          <p class="education-details">2023 – 2026 | CGPA: 8.91</p>
+          <div class="edu-extra">
+            <strong>Relevant coursework:</strong> Data Structures, Web Development, Database Management, Python Programming, Software Engineering.
+          </div>
+        </article>
+        <article class="education-card">
+          <h3>Higher Secondary Certificate (HSC)</h3>
+          <p>Maharashtra State Board</p>
+          <p class="education-details">Percentage: 76.50%</p>
+          <div class="edu-extra">
+            <strong>Focus:</strong> Science stream with Computer Science and Mathematics.
+          </div>
+        </article>
+        <article class="education-card">
+          <h3>Secondary School Certificate (SSC)</h3>
+          <p>Maharashtra State Board</p>
+          <p class="education-details">Percentage: 86.60%</p>
+          <div class="edu-extra">
+            <strong>Highlights:</strong> Consistent academic performance and active participation in tech activities.
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS -->
+  <section class="section skills-section reveal" id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-container">
+        <article class="skill-card">
+          <h3>Programming Languages</h3>
+          <ul class="skill-list">
+            <li>Python</li><li>Java</li><li>C</li><li>SQL</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Web Technologies</h3>
+          <ul class="skill-list">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive Design</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Tools and Technologies</h3>
+          <ul class="skill-list">
+            <li>Power BI</li><li>SQLite</li><li>VS Code</li><li>GitHub</li><li>Microsoft Office</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Creative Skills</h3>
+          <ul class="skill-list">
+            <li>Canva</li><li>Basic Video Editing</li><li>Content Creation</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Soft Skills</h3>
+          <ul class="skill-list">
+            <li>Communication</li><li>Teamwork</li><li>Time Management</li><li>Adaptability</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROJECTS -->
+  <section class="section projects-section reveal" id="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-container">
+        <!-- Project 1: VoiceCare System -->
+        <article class="project-card">
+          <h3>VoiceCare System</h3>
+          <p class="project-description">A management system for voice therapy: it stores patient information, logs therapy sessions and tracks each patient's progress.</p>
+          <ul class="project-highlights">
+            <li>Patient record management with SQLite</li>
+            <li>Session tracking and progress notes</li>
+            <li>Clean, responsive front-end interface</li>
+          </ul>
+          <h4>Technologies Used</h4>
+          <ul class="project-tech-list">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SQLite</li>
+          </ul>
+          <!-- TODO: replace with this project's repository URL -->
+          <div class="project-links">
+            <a href="https://github.com/GaneshMandlik07" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          </div>
+        </article>
+
+        <!-- Project 2: Data Analytics Dashboard -->
+        <article class="project-card">
+          <h3>Data Analytics Dashboard</h3>
+          <p class="project-description">A Power BI dashboard with data cleaning, KPI cards, interactive charts and filters for spotting trends in raw datasets.</p>
+          <ul class="project-highlights">
+            <li>Interactive charts and filters</li>
+            <li>KPI tracking and summary cards</li>
+            <li>Data cleaning and transformation</li>
+          </ul>
+          <h4>Technologies Used</h4>
+          <ul class="project-tech-list">
+            <li>Power BI</li><li>Data Modeling</li><li>Visualization</li>
+          </ul>
+          <!-- TODO: replace with this project's repository URL -->
+          <div class="project-links">
+            <a href="https://github.com/GaneshMandlik07" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          </div>
+        </article>
+
+        <!-- Project 3: Food Nutrient Indicator -->
+        <article class="project-card">
+          <h3>Food Nutrient Indicator</h3>
+          <p class="project-description">An electronics-based project that indicates food-related nutrient information using embedded technology — a hands-on mix of hardware and code.</p>
+          <ul class="project-highlights">
+            <li>Arduino-based sensor integration</li>
+            <li>Embedded C logic for readings</li>
+            <li>Won 3rd Rank at Avishkar (Tech Setu)</li>
+          </ul>
+          <h4>Technologies Used</h4>
+          <ul class="project-tech-list">
+            <li>Arduino</li><li>Embedded C</li><li>Electronics</li>
+          </ul>
+          <!-- TODO: replace with this project's repository URL -->
+          <div class="project-links">
+            <a href="https://github.com/GaneshMandlik07" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          </div>
+        </article>
+
+        <!-- Project 4: Daily Tracker -->
+        <article class="project-card">
+          <h3>Daily Tracker</h3>
+          <p class="project-description">A personal productivity web app that helps you plan your day, track habits, and monitor your daily progress. Tasks, priorities, and notes are saved automatically on your device.</p>
+          <ul class="project-highlights">
+            <li>Add tasks with category and priority</li>
+            <li>Top 3 priorities and quick notes</li>
+            <li>Daily habits and progress tracking</li>
+            <li>Data persists locally — no account needed</li>
+          </ul>
+          <h4>Technologies Used</h4>
+          <ul class="project-tech-list">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>LocalStorage</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://ganeshmandlik07.github.io/Tracker/" target="_blank" rel="noopener noreferrer">Live Demo →</a>
+            <a href="https://github.com/GaneshMandlik07/Tracker" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Project 5: File Converter App -->
+        <article class="project-card">
+          <h3>File Converter App</h3>
+          <p class="project-description">A simple, handy tool for converting files between formats right in the browser. Built to be straightforward and quick — no installations or sign-ups.</p>
+          <ul class="project-highlights">
+            <li>Client-side file conversion</li>
+            <li>Simple, clean user interface</li>
+            <li>Fast and privacy-friendly (runs in browser)</li>
+          </ul>
+          <h4>Technologies Used</h4>
+          <ul class="project-tech-list">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <!-- TODO: replace with this project's repository URL -->
+          <div class="project-links">
+            <a href="https://github.com/GaneshMandlik07" target="_blank" rel="noopener noreferrer">GitHub profile →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CERTIFICATIONS -->
+  <section class="section certifications-section reveal" id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certifications and Achievements</h2>
+      <ul class="certification-list">
+        <li>Infosys Foundation certification<span class="cert-meta">Programming and technology fundamentals</span></li>
+        <li>Nirmaan certification<span class="cert-meta">Innovation and project development</span></li>
+        <li>College certification<span class="cert-meta">Academic and technical participation</span></li>
+        <li class="win">Avishkar – 3rd Rank for Tech Setu electronic project<span class="cert-meta">University-level innovation competition</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. STRENGTHS -->
+  <section class="section strengths-section reveal" id="strengths">
+    <div class="container">
+      <h2 class="section-title">My Strengths</h2>
+      <ul class="strength-list">
+        <li>Problem-solving mindset</li>
+        <li>Willingness to learn new technologies</li>
+        <li>Self-learning ability</li>
+        <li>Adaptability</li>
+        <li>Consistency and dedication</li>
+        <li>Clear communication</li>
+        <li>Time management</li>
+        <li>Team collaboration</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. FAQ -->
+  <section class="section faq-section reveal" id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">What kind of roles are you looking for?<span class="plus">+</span></button>
+          <div class="faq-a">I'm open to entry-level roles in web development, front-end development, data analytics, or general software development where I can contribute and keep growing.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Are you open to internships or freelance work?<span class="plus">+</span></button>
+          <div class="faq-a">Yes — I'm open to internships, freelance projects, and collaborative work that helps me apply my skills to real problems.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What technologies do you enjoy working with most?<span class="plus">+</span></button>
+          <div class="faq-a">I enjoy front-end work with HTML, CSS, and JavaScript, Python scripting, and building dashboards in Power BI. I'm also comfortable with SQL and SQLite for data storage.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How can I contact you?<span class="plus">+</span></button>
+          <div class="faq-a">You can email me at ommandlik4046@gmail.com, or connect with me on GitHub or LinkedIn. The contact form below also works — I'll get back to you as soon as I can.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What are you learning right now?<span class="plus">+</span></button>
+          <div class="faq-a">I'm currently deepening my JavaScript and full-stack skills, and exploring more advanced data analytics techniques.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT -->
+  <section class="section contact-section reveal" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-wrap">
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:ommandlik4046@gmail.com">ommandlik4046@gmail.com</a></p>
+          <p><strong>Location:</strong> Pune, Maharashtra</p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/GaneshMandlik07" target="_blank" rel="noopener noreferrer">Visit GitHub</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ganesh-mandlik-379274320/" target="_blank" rel="noopener noreferrer">Visit LinkedIn</a></p>
+          <p><strong>Availability:</strong> Open to opportunities & collaborations</p>
+        </div>
+        <div class="contact-form-container">
+          <h3>Send Me a Message</h3>
+          <form class="contact-form" id="contact-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name" maxlength="100" required>
+              <span class="field-error" id="name-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" maxlength="254" required>
+              <span class="field-error" id="email-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <small>(optional)</small></label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" maxlength="20">
+              <span class="field-error" id="phone-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Enter message subject" maxlength="150" required>
+              <span class="field-error" id="subject-error" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." maxlength="3000" required></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+            <!-- Honeypot: hidden from humans, bots fill it in -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <button type="submit" class="submit-btn" id="contact-submit">
+              <span class="btn-label">Send Message </span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Ganesh Mandlik. All Rights Reserved.</p>
+    <a href="#home" class="back-to-top">Back to Top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/contact-config.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/contact.js"></script>
+</body>
+</html>
