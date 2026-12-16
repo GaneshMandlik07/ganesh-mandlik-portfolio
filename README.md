@@ -67,7 +67,7 @@ Savitribai Phule Pune University
 ## 📫 Connect With Me
 
 - 🌐 Portfolio: [ganeshmandlik07.github.io/ganesh-mandlik-portfolio](https://ganeshmandlik07.github.io/ganesh-mandlik-portfolio/)
-- 💼 LinkedIn: [Add Your LinkedIn Profile]([https://www.linkedin.com](https://www.linkedin.com/in/ganesh-mandlik-379274320/))
+- 💼 LinkedIn: [Add Your LinkedIn Profile](https://www.linkedin.com/in/ganesh-mandlik-379274320/)
 - 🐙 GitHub: [@GaneshMandlik07](https://github.com/GaneshMandlik07)
 - 📧 Email: Add your professional email address here.
 
